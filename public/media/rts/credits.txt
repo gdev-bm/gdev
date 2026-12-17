@@ -1,0 +1,145 @@
+Clone Wars: Fleet Command
+Geonosis preview and screenshots
+
+An unofficial, non-commercial fan project by Gabriel Jones.
+Star Wars and The Clone Wars are trademarks of Lucasfilm Ltd.
+Neither Lucasfilm nor Disney is affiliated with the project or endorses it.
+
+The models below are licensed under Creative Commons Attribution 4.0.
+https://creativecommons.org/licenses/by/4.0/
+
+For the game, models were scaled and reoriented, meshes optimized and
+textures compressed. Some models were recolored, re-rigged or split into
+moving parts. The game adds custom animation, lighting and effects.
+
+Space
+-----
+
+Venator-Class Star Destroyer by A308 Digital
+https://sketchfab.com/3d-models/venator-class-star-destroyer-5c2d88be90384395a2b4c23c7203e7d6
+https://sketchfab.com/A308
+
+Star Wars: The Clone Wars Munificent (S7 Style) by lolqeeeeeeeeee
+https://sketchfab.com/3d-models/star-wars-the-clone-wars-munificent-s7-style-b5ecc9caf3a84305b5718e1e29b8b573
+https://sketchfab.com/lolqeeeeeeeeee
+
+CW- Providence "Invisible Hand" (not available) by lolqeeeeeeeeee
+https://sketchfab.com/3d-models/cw-providence-invisible-hand-not-available-c34a353f234e477f823e10ee831dae3a
+https://sketchfab.com/lolqeeeeeeeeee
+
+Acclamator Class Star Destroyer by Cpt.Kirk
+https://sketchfab.com/3d-models/acclamator-class-star-destroyer-7e926c8bcaa44d82a84aac7b6244551d
+https://sketchfab.com/CaptainJamesKirk
+
+Arquitens-Class Light Cruiser by A308 Digital
+https://sketchfab.com/3d-models/arquitens-class-light-cruiser-802fa70fb8cd46f5b741cb6b99f66229
+https://sketchfab.com/A308
+
+ARC-170 Starfighter by DrEgguin
+https://sketchfab.com/3d-models/arc-170-starfighter-b9407262cdf34d37b0720ca6b70469be
+https://sketchfab.com/DrEgguin
+
+Vulture Droid by DrEgguin
+https://sketchfab.com/3d-models/vulture-droid-5542f951834e4032b229ebdee12d3310
+https://sketchfab.com/DrEgguin
+
+Lucrehulk by Professor_E12
+https://sketchfab.com/3d-models/lucrehulk-8bb11e0ad31e4b23b1783e10242c5115
+https://sketchfab.com/Professor_E12
+
+Ground
+------
+
+AV-7 anti Vehicle Cannon by pesawatkertas
+https://sketchfab.com/3d-models/av-7-anti-vehicle-cannon-219662c30f984123a4212bc4d7218b31
+https://sketchfab.com/pesawatkertas
+
+Star Wars LAAT/i Gunship by smithson17
+https://sketchfab.com/3d-models/77e5a30af490488c8019dcb3780ec847
+https://sketchfab.com/smithson17
+
+LAAT/c by Teck S.
+https://sketchfab.com/3d-models/laatc-05decf788a3c46ddaf253f257dc0fe1b
+https://sketchfab.com/joaocarlos98
+
+DC-15A by KO71K
+https://sketchfab.com/3d-models/dc-15a-9ac0bc0cb2b240f3a149ca405512fd33
+https://sketchfab.com/KO71K
+
+Z-6 rotary blaster cannon by KO71K
+https://sketchfab.com/3d-models/z-6-rotary-blaster-cannon-a9db2e46c4b2479996561fa423aeb44d
+https://sketchfab.com/KO71K
+
+Super Battle Droid B2 Animated (Training) by Suvalien
+https://sketchfab.com/3d-models/super-battle-droid-b2-animated-training-a0f947934672450bad323d6438499812
+https://sketchfab.com/Suvalien
+
+SPHA-T by bruhepic925
+https://sketchfab.com/3d-models/spha-t-d3f4c3310fbf492984c4ca1807cc3c39
+https://sketchfab.com/bruhepic925
+
+TX-130 Saber-class Fighter Tank Clone Wars by LarsH
+https://sketchfab.com/3d-models/tx-130-saber-class-fighter-tank-clone-wars-5507d2f2313e4fb7aa6d9d18f97d70e0
+https://sketchfab.com/LarsH
+
+Dwarf Spider Droid by Mind Mulch for The Masses
+https://sketchfab.com/3d-models/dwarf-spider-droid-4f5d54b98b744c439a14fd897b946a4e
+https://sketchfab.com/mindmulchforthemasses
+
+Hailfire Droid by CaptainRex221
+https://sketchfab.com/3d-models/hailfire-droid-32248871657243ef8772aa80206c5f55
+https://sketchfab.com/CaptainRex221
+
+CL TR P2 212th attack battalion by InterGalacticSupplyYard (thomas_125)
+https://sketchfab.com/3d-models/cl-tr-p2-212th-attack-battalion-001f369aea9044499943d5966b7090e3
+https://sketchfab.com/thomas_125
+
+Star Wars B1 Battle Droid by tegnemaskin
+https://sketchfab.com/3d-models/star-wars-b1-battle-droid-ade3a1205cce449caf91f78e595e5676
+https://sketchfab.com/tegnemaskin
+
+Star Wars E5 Blaster Rifle by tegnemaskin
+https://sketchfab.com/3d-models/star-wars-e5-blaster-rifle-b758a58d473849feb76541521db7bf07
+https://sketchfab.com/tegnemaskin
+
+AT-TE Walker (Animated) by R3negadeAidan
+https://sketchfab.com/3d-models/at-te-walker-animated-81ef81cf6c554055b741b43a1a08d69f
+https://sketchfab.com/R3negadeAidan
+
+-Star Wars- AAT by ARKON MAREK
+https://sketchfab.com/3d-models/star-wars-aat-9ed126f4616a482fabee52b0e0d46e52
+https://sketchfab.com/ARKON-83
+
+LAAT - Low Altitude Assault Transport by Mind Mulch for The Masses
+https://sketchfab.com/3d-models/laat-low-altitude-assault-transport-cf7f6043210a418abdd818d5e8dd0fd8
+https://sketchfab.com/mindmulchforthemasses
+
+droid gun ship by bruhepic925
+https://sketchfab.com/3d-models/droid-gun-ship-7e886194ea944964bc7df5b0dfe78ca8
+https://sketchfab.com/bruhepic925
+
+Star Wars: XQ6 Platform by Daniel Andersson
+https://sketchfab.com/3d-models/star-wars-xq6-platform-54fa4ea052e64dcf9caba6e91db9612e
+https://sketchfab.com/DanielAndersson
+
+Star Wars: Geonosis Build Prop. by HammerWorks
+https://sketchfab.com/3d-models/star-wars-geonosis-build-prop-647d95a5f312485c888290bbabab0352
+https://sketchfab.com/HammerWorks
+
+Geonosian Temple by TM05
+https://sketchfab.com/3d-models/geonosian-temple-528f91ab2c9d4943b3f97a9a324f4690
+https://sketchfab.com/TM05
+
+Geonosis
+--------
+The planet uses Solar System Scope's 8K Mars texture, based on NASA imagery.
+The texture was mirrored, recentered, recolored and resized. The ice caps
+were removed and a normal map was derived from the relief shading.
+https://www.solarsystemscope.com/textures/
+https://creativecommons.org/licenses/by/4.0/
+
+Terrain textures from Poly Haven (CC0)
+Sandy Gravel 02 by Dario Barresi, https://polyhaven.com/a/sandy_gravel_02
+Red Laterite Soil Stones by Amal Kumar, https://polyhaven.com/a/red_laterite_soil_stones
+Rock Boulder Cracked by Dario Barresi, Dimitrios Savva, https://polyhaven.com/a/rock_boulder_cracked
+Cliff Side by Dario Barresi, Dimitrios Savva, Jarod Guest, https://polyhaven.com/a/cliff_side
