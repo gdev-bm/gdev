@@ -5,7 +5,7 @@ tagline: Base-building survival horror on the Moon
 summary: Land a Starship, build a colony and put robots to work. Then the sun goes down, and something comes out of the caves.
 order: 1
 featured: true
-status: in-development
+status: live
 tags: [Game, Three.js, Blender]
 cover: ../../assets/projects/mare/cover.jpg
 video: /media/mare/loop.mp4

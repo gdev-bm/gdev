@@ -45,7 +45,7 @@ const jsonLd = d.schema && {
       description: d.summary,
       thumbnailUrl: abs(poster(p)!),
       contentUrl: abs(d.video),
-      uploadDate: '2026-10-25',
+      uploadDate: d.videoDate ?? '2026-10-25',
     },
   }),
 };

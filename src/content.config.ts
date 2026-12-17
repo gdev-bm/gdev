@@ -18,6 +18,7 @@ const projects = defineCollection({
       coverFit: z.enum(['cover', 'contain']).default('cover'),
       logo: image().optional(),
       video: z.string().optional(),
+      videoDate: z.iso.date().optional(),
       gallery: z.array(z.object({ src: image(), alt: z.string() })).default([]),
       links: z
         .object({
