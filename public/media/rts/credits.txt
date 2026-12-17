@@ -1,5 +1,5 @@
 Clone Wars: Fleet Command
-Geonosis preview and screenshots
+Ryloth and Geonosis gameplay, cinematics and screenshots
 
 An unofficial, non-commercial fan project by Gabriel Jones.
 Star Wars and The Clone Wars are trademarks of Lucasfilm Ltd.
@@ -46,6 +46,13 @@ https://sketchfab.com/DrEgguin
 Lucrehulk by Professor_E12
 https://sketchfab.com/3d-models/lucrehulk-8bb11e0ad31e4b23b1783e10242c5115
 https://sketchfab.com/Professor_E12
+
+BTL-B Y-Wing by A308 Digital
+https://sketchfab.com/3d-models/btl-b-y-wing-102aab8967174476b264d69e979f9d70
+https://sketchfab.com/A308
+
+The Y-wing was reoriented, its turrets simplified and its engine glow adjusted.
+The surface of Ryloth was generated procedurally for the game.
 
 Ground
 ------

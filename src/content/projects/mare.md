@@ -3,7 +3,7 @@ title: Mare
 year: '2026'
 tagline: Base-building survival horror on the Moon
 summary: Land a Starship, build a colony and put robots to work. Then the sun goes down, and something comes out of the caves.
-order: 1
+order: 3
 featured: true
 status: live
 tags: [Game, Three.js, Blender]

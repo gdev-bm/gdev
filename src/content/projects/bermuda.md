@@ -3,7 +3,7 @@ title: Bermuda · South Shore
 year: '2026'
 tagline: From pink sand to coral reef in real time
 summary: Watch waves wash up the sand, swim past the limestone headland or follow a school of blue tangs through the reef.
-order: 3
+order: 2
 featured: true
 status: live
 tags: [Three.js, WebGL 2, Web Audio]

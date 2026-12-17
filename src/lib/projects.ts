@@ -18,7 +18,7 @@ export const statusLabel: Record<Project['data']['status'], string> = {
   ongoing: 'Ongoing',
 };
 
-export const poster = (p: Project) => p.data.video?.replace(/loop\.mp4$/, 'poster.jpg');
+export const poster = (p: Project) => p.data.video?.replace(/loop\.mp4(?=\?|$)/, 'poster.jpg');
 
 export const hostOf = (url: string) => new URL(url).host.replace(/^www\./, '');
 

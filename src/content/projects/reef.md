@@ -3,7 +3,7 @@ title: Reef
 year: '2026'
 tagline: A real-time Bermuda patch reef, rendered in the browser
 summary: An 80 × 50 m slab of beach, lagoon and coral with a full day and night cycle. Orbit it from above, or zoom in and dive under.
-order: 2
+order: 4
 featured: true
 status: live
 tags: [WebGPU, Three.js, Blender]

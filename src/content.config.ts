@@ -19,6 +19,13 @@ const projects = defineCollection({
       logo: image().optional(),
       video: z.string().optional(),
       videoDate: z.iso.date().optional(),
+      cinematics: z.array(z.object({
+        title: z.string(),
+        description: z.string(),
+        src: z.string(),
+        poster: z.string(),
+        duration: z.string(),
+      })).default([]),
       gallery: z.array(z.object({ src: image(), alt: z.string() })).default([]),
       links: z
         .object({

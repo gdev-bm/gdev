@@ -83,6 +83,7 @@ const jsonLd = d.schema && {
             </a>
           )
         }
+        {d.cinematics.length > 0 && <a class="btn" href="#cinematics">Watch cinematics</a>}
       </div>
       {d.requires && <p class="requires mono">Requires {d.requires}</p>}
     </header>
@@ -96,6 +97,37 @@ const jsonLd = d.schema && {
         )
       }
     </div>
+
+    {
+      d.cinematics.length > 0 && (
+        <section id="cinematics" aria-labelledby="cinematics-title">
+          <h2 class="label" id="cinematics-title">In-game cinematics</h2>
+          <div class="movies">
+            {d.cinematics.map((movie) => (
+              <figure>
+                <video
+                  controls
+                  playsinline
+                  preload="none"
+                  width="1280"
+                  height="720"
+                  poster={movie.poster}
+                  src={movie.src}
+                  aria-label={movie.title}
+                >
+                  <a href={movie.src}>Watch {movie.title}</a>
+                </video>
+                <figcaption>
+                  <h3>{movie.title}</h3>
+                  <span class="mono">{movie.duration} · Silent</span>
+                  <p>{movie.description}</p>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        </section>
+      )
+    }
 
     <div class="body">
       <aside>
@@ -216,6 +248,51 @@ const jsonLd = d.schema && {
   }
   .prose :global(li) {
     margin-bottom: 10px;
+  }
+  #cinematics {
+    margin-top: 56px;
+    scroll-margin-top: 24px;
+  }
+  #cinematics h2 {
+    margin: 0 0 20px;
+  }
+  .movies {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+    gap: 32px 20px;
+  }
+  figure {
+    margin: 0;
+  }
+  figure video {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border-radius: var(--radius);
+    border: 1px solid var(--line);
+    background: black;
+  }
+  figcaption {
+    margin-top: 16px;
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 6px 16px;
+  }
+  figcaption h3 {
+    margin: 0 auto 0 0;
+    font: 600 20px/1.3 var(--mono);
+    letter-spacing: -0.03em;
+  }
+  figcaption span {
+    color: var(--text-2);
+    font-size: 12px;
+  }
+  figcaption p {
+    margin: 0;
+    flex-basis: 100%;
+    color: var(--text-2);
+    font-size: 15px;
   }
   .gallery {
     margin-top: 64px;
