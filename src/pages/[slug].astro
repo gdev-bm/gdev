@@ -91,7 +91,7 @@ const jsonLd = d.schema && {
     <div class:list={['hero', d.coverFit]}>
       {
         d.video ? (
-          <VideoLoop src={d.video} poster={poster(p)} label={`${d.title} gameplay`} />
+          <VideoLoop mobileLoop={d.mobileLoop} src={d.video} poster={poster(p)} label={`${d.title} gameplay`} />
         ) : (
           <Image src={d.cover} alt="" widths={[800, 1600]} sizes="(min-width: 1240px) 1240px, 100vw" />
         )

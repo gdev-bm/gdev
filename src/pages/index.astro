@@ -43,7 +43,7 @@ const jsonLd = {
       featured.map((p, i) => (
         <article class:list={['feature', { flip: i % 2 }]}>
           <a class="media" href={`/${p.id}/`}>
-            <VideoLoop src={p.data.video!} poster={poster(p)} label={`${p.data.title} gameplay`} />
+            <VideoLoop mobileLoop={p.data.mobileLoop} src={p.data.video!} poster={poster(p)} label={`${p.data.title} gameplay`} />
           </a>
           <div class="body">
             <div class="meta">

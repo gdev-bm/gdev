@@ -8,7 +8,8 @@ featured: true
 status: live
 tags: [Three.js, WebGPU, Web Audio]
 cover: ../../assets/projects/operator/cover.jpg
-video: /media/operator/loop.mp4
+video: /media/operator/loop.mp4?v=2
+mobileLoop: /media/operator/loop-v2.webp
 videoDate: '2026-12-19'
 gallery:
   - { src: ../../assets/projects/operator/cabin.jpg, alt: A Ranger looks out at the coastline from the open door of a Black Hawk }
