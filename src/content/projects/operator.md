@@ -11,6 +11,14 @@ cover: ../../assets/projects/operator/cover.jpg
 video: /media/operator/loop.mp4?v=2
 mobileLoop: /media/operator/loop-v2.webp
 videoDate: '2026-12-19'
+cinematics:
+  - title: The Longest Afternoon
+    description: Fly in with the Rangers from the coast of Mogadishu to the fast-rope landing outside Hotel Sahan.
+    duration: '1:34'
+    sound: true
+    src: /media/operator/intro/intro.mp4?v=2
+    poster: /media/operator/intro/intro-poster.webp
+    playlist: /media/operator/intro/intro.m3u8?v=2
 gallery:
   - { src: ../../assets/projects/operator/cabin.jpg, alt: A Ranger looks out at the coastline from the open door of a Black Hawk }
   - { src: ../../assets/projects/operator/hotel.jpg, alt: The squad approaches Hotel Sahan as helicopters lift off above the street }

@@ -83,7 +83,7 @@ const jsonLd = d.schema && {
             </a>
           )
         }
-        {d.cinematics.length > 0 && <a class="btn" href="#cinematics">Watch cinematics</a>}
+        {d.cinematics.length > 0 && <a class="btn" href="#cinematics">{d.cinematics.length === 1 && d.cinematics[0].playlist ? 'Watch intro' : 'Watch cinematics'}</a>}
       </div>
       {d.requires && <p class="requires mono">Requires {d.requires}</p>}
     </header>
@@ -113,13 +113,14 @@ const jsonLd = d.schema && {
                   height="720"
                   poster={movie.poster}
                   src={movie.src}
+                  data-playlist={movie.playlist}
                   aria-label={movie.title}
                 >
                   <a href={movie.src}>Watch {movie.title}</a>
                 </video>
                 <figcaption>
                   <h3>{movie.title}</h3>
-                  <span class="mono">{movie.duration} · Silent</span>
+                  <span class="mono">{movie.duration} · {movie.sound ? 'With sound' : 'Silent'}</span>
                   <p>{movie.description}</p>
                 </figcaption>
               </figure>
@@ -159,6 +160,38 @@ const jsonLd = d.schema && {
     </a>
   </article>
 </Layout>
+
+<script>
+  // The trailer and game are independent. Fetch the long film only on play.
+  for (const video of document.querySelectorAll<HTMLVideoElement>('video[data-playlist]')) {
+    const mp4 = video.src;
+    const playlist = video.dataset.playlist!;
+    const fallback = () => {
+      video.src = mp4;
+      void video.play().catch(() => {});
+    };
+    if (video.canPlayType('application/vnd.apple.mpegurl')) {
+      video.src = playlist;
+      video.addEventListener('error', fallback, { once: true });
+    } else if ('MediaSource' in window) {
+      // Attach the player without loading a playlist or segments until Play.
+      import('hls.js/light').then(({ default: Hls }) => {
+        if (!Hls.isSupported() || !video.paused || video.currentTime) return;
+        const player = new Hls({ maxBufferLength: 12, maxMaxBufferLength: 16 });
+        player.on(Hls.Events.ERROR, (_, data) => {
+          if (!data.fatal) return;
+          player.destroy();
+          fallback();
+        });
+        player.attachMedia(video);
+        video.addEventListener('play', () => player.loadSource(playlist), { once: true });
+      }).catch(() => { /* Native MP4 remains available. */ });
+    }
+    document.querySelector('a[href="#cinematics"]')?.addEventListener('click', () => {
+      void video.play().catch(() => {});
+    });
+  }
+</script>
 
 <style>
   .back {

@@ -26,6 +26,8 @@ const projects = defineCollection({
         src: z.string(),
         poster: z.string(),
         duration: z.string(),
+        sound: z.boolean().default(false),
+        playlist: z.string().optional(),
       })).default([]),
       gallery: z.array(z.object({ src: image(), alt: z.string() })).default([]),
       links: z
